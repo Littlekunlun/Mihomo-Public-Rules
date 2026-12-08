@@ -1,23 +1,13 @@
-# === 国内大厂 App 进程直连 ===
-PROCESS-NAME,com.taobao.taobao,直接连接
-PROCESS-NAME,com.xunmeng.pinduoduo,直接连接
-PROCESS-NAME,com.sankuai.meituan,直接连接
-PROCESS-NAME,com.sankuai.meituan.takeoutnew,直接连接
-PROCESS-NAME,com.cmbchina.ccd.pluto.cmbActivity,直接连接
-PROCESS-NAME,cmb.pb,直接连接
-PROCESS-NAME,com.icbc,直接连接
-PROCESS-NAME,com.mfcloudcalculate.networkdisk,直接连接
+# === 国内大厂 App 进程直连（ClassicalText，仅用于 rules） ===
+PROCESS-NAME,com.taobao.taobao
+PROCESS-NAME,com.xunmeng.pinduoduo
+PROCESS-NAME,com.sankuai.meituan
+PROCESS-NAME,com.sankuai.meituan.takeoutnew
+PROCESS-NAME,com.cmbchina.ccd.pluto.cmbActivity
+PROCESS-NAME,cmb.pb
+PROCESS-NAME,com.icbc
+PROCESS-NAME,com.mfcloudcalculate.networkdisk
 
-# === 个人专属域名直连 ===
-DOMAIN-SUFFIX,aosm.ccwu.cc,直接连接
-DOMAIN,verifyapp.hicore.cc,直接连接
-DOMAIN-SUFFIX,hicore.cc,直接连接
-DOMAIN-KEYWORD,getui,直接连接
-DOMAIN-KEYWORD,gepush,直接连接
-DOMAIN-SUFFIX,alipayobjects.com,直接连接
-DOMAIN-SUFFIX,iesdev.com,直接连接
-DOMAIN,wsx666.dpdns.org,直接连接
-
-# === 图片/CDN 加载慢补丁 ===
-# PROCESS-NAME,com.coolapk.market,直接连接
-# PROCESS-NAME,com.max.xiaoheihe,直接连接
+# === 图片/CDN 加载慢备用（按需取消注释） ===
+# PROCESS-NAME,com.coolapk.market
+# PROCESS-NAME,com.max.xiaoheihe

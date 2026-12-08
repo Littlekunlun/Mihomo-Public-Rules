@@ -1,0 +1,10 @@
+# === 个人专属域名直连（ClassicalText） ===
+# 说明：因包含 DOMAIN-KEYWORD（getui / gepush），须使用 behavior: classical，
+# 并在主配置的 dns 与 rules 中均排在 Advertising / MyReject / AntiAD 之前防止被截胡。
+DOMAIN-SUFFIX,aosm.ccwu.cc
+DOMAIN-SUFFIX,hicore.cc
+DOMAIN-KEYWORD,getui
+DOMAIN-KEYWORD,gepush
+DOMAIN-SUFFIX,alipayobjects.com
+DOMAIN-SUFFIX,iesdev.com
+DOMAIN,wsx666.dpdns.org
